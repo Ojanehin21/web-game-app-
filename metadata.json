@@ -1,0 +1,6 @@
+{
+  "name": "Tic-Tac-Toe Sheets Ledger",
+  "description": "Play X and O Tic-Tac-Toe with custom player names and record or view match results live on Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
